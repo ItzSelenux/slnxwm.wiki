@@ -1,6 +1,6 @@
 # index
 
-1.- Default Keyboard Shortcuts
+1.- [Default Keybinds](https://github.com/ItzSelenux/slnxwm/wiki/Default-Keybinds)
 
 2.- Change Keyboard Shortcuts
 
