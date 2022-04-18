@@ -29,10 +29,6 @@ key                    | Do          |
  Super + F1            | Tile Layout          |
  Super + F2            | Monocle Layout           |
  Ctrl + F3             | Freeform layout           |
- Super + Left          | enlarge to left |
- Super + Right         | enlarge to right|
- Shift + Left          | focus to left |
- Shift + Right         | focus to Right |
  Super + B             | toggle toolbar |
 
 ## Session
