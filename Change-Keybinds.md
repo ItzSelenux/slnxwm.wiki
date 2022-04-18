@@ -18,7 +18,7 @@ Ctrl+Super+T = Console emulator
 
 Shift+Q = Quit DWM
 
-` {ControlMask|ShiftMask,           XK_Q,      quit,           {0} } `
+` { ControlMask|ShiftMask,           XK_Q,      quit,           {0} } `
 
 i recomend to follow default keybinds to modify or add some
 
