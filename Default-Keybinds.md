@@ -33,6 +33,7 @@ key                    | Do          |
  Super + Right         | enlarge to right|
  Shift + Left          | focus to left |
  Shift + Right         | focus to Right |
+ Super + B             | toggle toolbar |
 
 ## Session
 
