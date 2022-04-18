@@ -34,7 +34,7 @@ key                    | Do          |
  Shift + Left          | focus to left |
  Shift + Right         | focus to Right |
 
-## Workspaces and layouts
+## Session
 
 Key                    | Do          |
 ---------------------- | ----------- |
