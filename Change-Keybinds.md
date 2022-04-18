@@ -1,11 +1,12 @@
-- Where are the keybinds?
+# Where are the keybinds?
 the keybinds are on `config.def.h` starting from the line `80`
 
-- Keybind format 
+# Keybinds 
+### Keybind format 
 
  the keybind format is `modifier,       XK_KEY , Function, Argument`
 
-- Keybind Examples:
+### Keybind Examples:
 
 Super+Space = Rofi
 
@@ -21,20 +22,23 @@ Shift+Q = Quit DWM
 
 i recomend to follow default keybinds to modify or add some
 
-- Custom Commands
+# Custom Commands
 
 between line `72` and `77` there is the commands, you can modify or add a custom command
 
-- Custom Command Format
+### Custom Command Format
 `static const char *name[] = {"command", "parameter", NULL };`
 
-- Custom Command Examples
+### Custom Command Examples
 
 Open File Manager:
+
 `static const char *explorer[]  = {  "nemo", NULL };`
 
 Open Screenshooter
+
 `static const char *print [] =  { "mate-screenshot", "-i", NULL };`
 
 Open Rofi
+
 `static const char *rofi[] = {"rofi", "-show", "drun", NULL };`
