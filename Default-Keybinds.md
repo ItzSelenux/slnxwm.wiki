@@ -17,8 +17,7 @@ key                    | Do          |
  Super + Q             | Close           |
  Super + Left          | enlarge to left |
  Super + Right         | enlarge to right|
- Shift + Left          | focus to left |
- Shift + Right         | focus to Right |
+ Shift + Tab          | Switch Focus |
 
 ## Workspaces and layouts
 
