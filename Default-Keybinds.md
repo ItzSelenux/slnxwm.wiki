@@ -15,6 +15,7 @@ key                    | Do          |
  Super + RClick        | Resize (untile) |
  Super + MClick        | ReTile          |
  Super + Q             | Close           |
+Super + Up             | Zoom           |
  Super + Left          | enlarge to left |
  Super + Right         | enlarge to right|
  Shift + Tab          | Switch Focus |
